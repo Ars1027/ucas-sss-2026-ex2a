@@ -120,7 +120,13 @@ sudo sysctl -w kernel.yama.ptrace_scope=1   # 实验结束后还原
 
 ## 日志
 
-`logs/` 下的文件均由 `exploits/collect_logs.sh` 生成：
+`logs/` 下的文件均由 `exploits/collect_logs.sh` 生成。该脚本可指定目标目录，默认当前目录；目标目录中需要同时存在样本与脚本（即 `run/` 里的布局）：
+
+```bash
+cd run
+../exploits/collect_logs.sh .   # 日志写入 run/logs，dmesg 部分需要 sudo
+cp -r logs/* ../logs/          # 覆盖仓库内的旧日志
+```
 
 | 文件 | 内容 |
 | --- | --- |
