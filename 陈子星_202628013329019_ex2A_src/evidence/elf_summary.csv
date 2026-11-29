@@ -1,0 +1,9 @@
+sample,class,file_bytes,program_headers,section_headers,load_segments
+ret2text,ELF32,9915,9,35,2
+ret2shellcode,ELF32,9708,9,35,2
+ret2libc1,ELF32,9989,9,35,2
+ret2libc2,ELF32,9968,9,35,2
+ret2libc3,ELF32,9937,9,35,2
+rop,ELF32,735740,6,36,2
+smallest,ELF64,408,2,3,1
+ret2shellcode_nx,ELF32,9708,9,35,2
