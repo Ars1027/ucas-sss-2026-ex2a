@@ -1,0 +1,7 @@
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+Python 3.10.12
+pwntools 4.15.1
+ld.so (Ubuntu GLIBC 2.35-0ubuntu3.18) stable release version 2.35.
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+2
+0
