@@ -1,5 +1,0 @@
-"sample","region","permissions","bytes"
-"ret2shellcode","writable image mapping","rw-p","4096"
-"ret2shellcode","stack","rwxp","135168"
-"ret2shellcode_nx","writable image mapping","rw-p","4096"
-"ret2shellcode_nx","stack","rw-p","135168"
