@@ -1,0 +1,24 @@
+== rop ==
+0x08049421 : int 0x80
+0x080bb196 : pop eax ; ret
+0x0806eb69 : pop ebx ; pop edx ; ret
+0x0806eb91 : pop ecx ; pop ebx ; ret
+0x0806eb90 : pop edx ; pop ecx ; pop ebx ; ret
+0x0806eb6a : pop edx ; ret
+0x0806eb68 : pop esi ; pop ebx ; pop edx ; ret
+== ret2libc2 ==
+0x0804843d : pop ebx ; ret
+== ret2libc1 exports ==
+     1: 00000000     0 FUNC    GLOBAL DEFAULT  UND gets@GLIBC_2.0 (2)
+     3: 00000000     0 FUNC    GLOBAL DEFAULT  UND puts@GLIBC_2.0 (2)
+     4: 00000000     0 FUNC    GLOBAL DEFAULT  UND system@GLIBC_2.0 (2)
+    54: 00000000     0 FUNC    GLOBAL DEFAULT  UND gets@@GLIBC_2.0
+    60: 00000000     0 FUNC    GLOBAL DEFAULT  UND puts@@GLIBC_2.0
+    61: 00000000     0 FUNC    GLOBAL DEFAULT  UND system@@GLIBC_2.0
+    82: 0804a03c     4 OBJECT  GLOBAL DEFAULT   24 shell
+== ret2libc2 exports ==
+     2: 00000000     0 FUNC    GLOBAL DEFAULT  UND gets@GLIBC_2.0 (2)
+     5: 00000000     0 FUNC    GLOBAL DEFAULT  UND system@GLIBC_2.0 (2)
+    55: 00000000     0 FUNC    GLOBAL DEFAULT  UND gets@@GLIBC_2.0
+    59: 0804a080   100 OBJECT  GLOBAL DEFAULT   25 buf2
+    62: 00000000     0 FUNC    GLOBAL DEFAULT  UND system@@GLIBC_2.0

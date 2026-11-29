@@ -1,0 +1,19 @@
+== uname ==
+Linux VM-0-9-ubuntu 5.15.0-171-generic #181-Ubuntu SMP Fri Feb 6 22:44:50 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+== release ==
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+== python ==
+Python 3.10.12
+pwntools 4.15.1
+== loader/libc ==
+ld.so (Ubuntu GLIBC 2.35-0ubuntu3.18) stable release version 2.35.
+== ldd ret2libc3 ==
+	linux-gate.so.1 (0xf7f65000)
+	libc.so.6 => /lib/i386-linux-gnu/libc.so.6 (0xf7d21000)
+	/lib/ld-linux.so.2 (0xf7f67000)
+== gcc ==
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+== randomize_va_space ==
+2
+== ptrace_scope ==
+0

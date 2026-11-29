@@ -1,0 +1,8 @@
+[762433.703431] ret2shellcode_n[3381521]: segfault at 804a080 ip 000000000804a080 sp 00000000fff56a50 error 15 in ret2shellcode_nx[804a000+1000]
+[762434.462556] ret2shellcode_n[3381536]: segfault at ffd9b13c ip 00000000ffd9b13c sp 00000000ffd9b1b0 error 15
+[762509.657241] ret2shellcode[3382702]: segfault at 804a080 ip 000000000804a080 sp 00000000ffa45970 error 15 in ret2shellcode[804a000+1000]
+[762510.415825] ret2shellcode_n[3382722]: segfault at 804a080 ip 000000000804a080 sp 00000000ff984560 error 15 in ret2shellcode_nx[804a000+1000]
+[762511.116721] ret2shellcode_n[3382737]: segfault at ffd1a8ec ip 00000000ffd1a8ec sp 00000000ffd1a960 error 15
+[762838.377165] ret2shellcode[3384896]: segfault at 804a080 ip 000000000804a080 sp 00000000fffa0ab0 error 15 in ret2shellcode[804a000+1000]
+[762839.143829] ret2shellcode_n[3384916]: segfault at 804a080 ip 000000000804a080 sp 00000000ffe18020 error 15 in ret2shellcode_nx[804a000+1000]
+[762839.903029] ret2shellcode_n[3384935]: segfault at ff9c295c ip 00000000ff9c295c sp 00000000ff9c29d0 error 15

@@ -1,0 +1,6 @@
+== ./ret2shellcode
+0804a000-0804b000 rw-p 00001000 fc:02 811816                             /home/ubuntu/sss_ex2a/ret2shellcode
+ff9aa000-ff9cb000 rwxp 00000000 00:00 0                                  [stack]
+== ./ret2shellcode_nx
+0804a000-0804b000 rw-p 00001000 fc:02 706140                             /home/ubuntu/sss_ex2a/ret2shellcode_nx
+ffcd0000-ffcf1000 rw-p 00000000 00:00 0                                  [stack]
